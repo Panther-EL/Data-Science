@@ -20,12 +20,14 @@ What is the total sales?
 Which products sell the most?
 Which categories generate the most revenue?
 Which regions generate the most sales?
-How do sales change over time?
+
+
 Profit
 Which products generate the most profit?
 Which products are losing money?
 Which categories have the highest profit margin?
 Which region is most profitable?
+
 Customers
 Which customer segment spends the most?
 Which segment generates the most profit?
