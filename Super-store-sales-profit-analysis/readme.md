@@ -1,4 +1,4 @@
-2. 🛒 Superstore Sales & Profit Analysis
+ Superstore Sales & Profit Analysis
 
 Kaggle dataset: SuperStore Sales Dataset
 
@@ -44,6 +44,5 @@ Bottom 10 products
 Sales vs profit scatter plot
 Difficulty
 
-⭐⭐⭐
 
 This is where you start thinking like a real data analyst rather than someone just learning Pandas.
