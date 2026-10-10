@@ -44,6 +44,7 @@ How many customers do we have?
 Which states have the most customers?
 How many customers make repeat purchases?
 What is the average order value?
+
 Products
 Which product categories generate the most revenue?
 Which categories have the highest number of orders?
